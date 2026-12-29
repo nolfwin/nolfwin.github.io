@@ -1,0 +1,6 @@
+# Optional links for co-author names on the publications page (currently none).
+# Example:
+# "sugiyama":
+#   - firstname: ["Masashi", "M."]
+#     url: https://example.com/
+{}

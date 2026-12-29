@@ -1,0 +1,9 @@
+# Badge colours for the "abbr" field in _bibliography/papers.bib.
+"Conference":
+  color: "#c1121f"
+"Journal":
+  color: "#1d6fb8"
+"Book Chapter":
+  color: "#2a9d8f"
+"Workshop / Preprint":
+  color: "#6c757d"
