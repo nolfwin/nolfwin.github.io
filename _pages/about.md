@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: นนทวัฒน์ เจริญภักดี (นัท) · チャロエンパックディー ノンタワット（ナット）<br>Researcher at <a href="https://www.preferred.jp/en/">Preferred Networks</a>
+subtitle: นนทวัฒน์ เจริญภักดี (นัท), チャロエンパックディー ノンタワット（ナット）<br>Researcher at <a href="https://www.preferred.jp/en/">Preferred Networks</a>, Visiting Scientist at <a href="https://aip.riken.jp/">RIKEN AIP</a>
 
 profile:
   align: right
@@ -21,7 +21,7 @@ profile:
     </style>
     <a class="typeracer-badge" href="https://data.typeracer.com/pit/profile?user=nolfwin" title="TypeRacer profile of nolfwin">
       <i class="fa-solid fa-keyboard"></i>
-      <span><span class="tr-name">TypeRacer · nolfwin</span><span class="tr-stats">typing race profile</span></span>
+      <span><span class="tr-name">TypeRacer: nolfwin</span><span class="tr-stats">typing race profile</span></span>
     </a>
 
 selected_papers: false
@@ -36,18 +36,18 @@ latest_posts:
   enabled: false
 ---
 
-My goal is to understand and develop trustworthy and reliable machine learning systems that work with humans to provide knowledge and useful technology to society. Currently, I am a researcher at [Preferred Networks](https://www.preferred.jp/en/), working on machine learning for healthcare and quantum chemistry domains.
+My long-term research goal is to develop trustworthy intelligent systems that collaborate with humans to deepen our understanding of the world and make more informed decisions. I currently work at [Preferred Networks](https://www.preferred.jp/en/), conducting research at the intersection of machine learning and scientific applications. In addition to exploring new machine learning methodologies, my work involves developing models for real-world industrial applications, particularly in healthcare and computational chemistry. I am also a visiting scientist at [RIKEN AIP](https://aip.riken.jp/).
 
-I completed my Ph.D. under the supervision of [Prof. Masashi Sugiyama](http://www.ms.k.u-tokyo.ac.jp/sugi/) in the [Sugiyama-Yokoya-Ishida Laboratory](http://www.ms.k.u-tokyo.ac.jp/), [Department of Computer Science](https://www.is.s.u-tokyo.ac.jp/english/), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html). During my Ph.D., I was honored with the Google Ph.D. Fellowship in Machine Learning (2020) and graduated with the Dean's Award for Outstanding Research Achievement. My doctoral thesis is "Theory and Algorithms of Machine Learning with Rejection Based on Loss Function Perspective".
+I completed my Ph.D. under the supervision of [Prof. Masashi Sugiyama](http://www.ms.k.u-tokyo.ac.jp/sugi/) in the [Department of Computer Science](https://www.is.s.u-tokyo.ac.jp/english/), [The University of Tokyo](https://www.u-tokyo.ac.jp/en/index.html). During my Ph.D., I was honored with the Google Ph.D. Fellowship in Machine Learning (2020) and graduated with the Dean's Award for Outstanding Research Achievement. My doctoral thesis is "Theory and Algorithms of Machine Learning with Rejection Based on Loss Function Perspective".
 
 #### Research interests
 
-I am interested in machine learning algorithm analysis and design in general. My current research topics include:
+I focus on the analysis, design, and evaluation of machine learning algorithms, with an emphasis on reliability and practical applicability. My research interests include:
 
-- Loss functions and evaluation metrics
-- Learning with a reject option
-- Weakly supervised learning
-- Domain adaptation
-- Anomaly detection
+- Loss functions, learning objectives, and evaluation metrics
+- Trustworthy machine learning
 - Uncertainty quantification
-- Applications: healthcare data analysis, neural network potentials for quantum chemistry, speech signal processing, computer vision, and natural language processing
+- Weakly supervised learning and domain adaptation
+- Anomaly detection and missing data imputation
+- Training and knowledge distillation of machine learning interatomic potentials (MLIPs)
+- Leveraging large language models to develop and evaluate reliable machine learning systems
